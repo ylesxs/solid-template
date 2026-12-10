@@ -12,7 +12,7 @@ function AppLayout(props: ParentProps) {
       <header class="app-header">
         <h1>{title()}</h1>
         <p>Rspack · TypeScript</p>
-        <div class="app-toolbar">
+        <div class="mt-6 flex flex-wrap items-start justify-between gap-2">
           <nav class="app-nav" aria-label={t("nav.label")}>
             <a href={paths()}>{t("nav.home")}</a>
             <a href={paths.about}>{t("nav.about")}</a>

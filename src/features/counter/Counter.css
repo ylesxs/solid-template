@@ -1,59 +1,93 @@
 .counter {
-  padding: clamp(1.25rem, 5vw, 2rem);
-  border: 1px solid #d3dfef;
-  border-radius: 1.25rem;
-  background: #fff;
-  box-shadow: 0 0.5rem 2rem rgb(35 73 121 / 8%);
+  display: grid;
+  grid-template-areas: "heading" "value" "actions";
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hairline);
+  transition: border-color 500ms;
+}
+
+.counter:hover {
+  border-color: var(--hairline-hover);
 }
 
 .counter h2 {
-  margin: 0;
-  font-size: 1.125rem;
+  grid-area: heading;
 }
 
 .counter-value {
-  display: block;
-  margin-block: 0.75rem 1.5rem;
+  grid-area: value;
   overflow-wrap: anywhere;
-  font-size: 3.5rem;
-  font-variant-numeric: tabular-nums;
-  font-weight: 700;
-  line-height: 1;
+  font-family: var(--font-serif);
+  font-size: clamp(48px, 8vw, var(--text-display));
+  font-weight: 400;
+  font-variant-numeric: lining-nums tabular-nums;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
 }
 
 .counter-actions {
+  grid-area: actions;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.625rem;
+  gap: 8px;
+  margin-top: 8px;
 }
 
 .counter-actions button {
-  min-width: 4.5rem;
-  min-height: 2.75rem;
-  padding-inline: 0.75rem;
-  border: 1px solid #bdcde2;
-  border-radius: 0.625rem;
-  color: #1d3857;
-  background: #fff;
+  padding: 16px 24px;
+  border: 1px solid var(--hairline-hover);
+  background: transparent;
+  font-size: var(--text-label);
+  font-weight: var(--label-weight);
+  line-height: var(--leading-label);
+  letter-spacing: var(--tracking-label);
+  text-transform: uppercase;
   cursor: pointer;
+  transition: background-color 200ms, border-color 200ms, color 200ms;
 }
 
 .counter-actions button:hover:not(:disabled) {
-  background: #eaf1fc;
+  border-color: var(--color-ink);
 }
 
 .counter-actions button:disabled {
-  color: #68798d;
-  background: #f2f6fc;
+  border-color: var(--hairline);
+  color: var(--color-graphite);
   cursor: default;
 }
 
 .counter-actions .counter-increment {
-  border-color: #1d54ae;
-  color: #fff;
-  background: #1d54ae;
+  padding-inline: 32px;
+  border-color: var(--color-ink);
+  background: var(--color-ink);
+  color: var(--color-paper);
 }
 
-.counter-actions .counter-increment:hover {
-  background: #16448f;
+.counter-actions .counter-increment:hover:not(:disabled) {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+@media (min-width: 48rem) {
+  .counter {
+    grid-template:
+      "heading actions" auto
+      "value actions" auto
+      / minmax(0, 3fr) minmax(0, 5fr);
+    column-gap: 48px;
+  }
+
+  .counter-actions {
+    align-self: end;
+    justify-content: end;
+    margin-top: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .counter,
+  .counter-actions button {
+    transition: none;
+  }
 }

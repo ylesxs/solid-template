@@ -66,6 +66,13 @@ Rspack 只把上述两个变量注入客户端。它们会出现在 JavaScript �
 
 Babel 使用 SolidJS 官方插件编译 JSX，由 TypeScript 独立检查类型。CSS 通过 Rspack 内置规则处理。
 
+## Tailwind CSS
+
+Tailwind CSS v4 通过 `@tailwindcss/webpack` 接入 Rspack。全局入口为 `src/styles.css`，扫描 `src/` 和 `index.html`。可以在 Solid JSX 中直接使用完整的工具类，例如 `class="flex flex-wrap gap-2"`。
+
+模板使用 Tailwind 的主题和工具类，沿用现有的全局基础样式。项目级主题变量可在 `src/styles.css` 中用 `@theme` 定义。
+
 - [SolidJS 手动配置](https://docs.solidjs.com/getting-started/manual-setup/)
 - [Rspack 配置](https://rspack.rs/config/)
 - [Solid Router](https://docs.solidjs.com/reference/solid-router/)
+- [Rspack 的 Tailwind CSS 配置](https://rspack.rs/guide/languages/css#tailwind-css)

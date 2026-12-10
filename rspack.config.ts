@@ -50,6 +50,7 @@ export default defineConfig({
       {
         test: /\.css$/,
         type: "css",
+        use: ["@tailwindcss/webpack"],
       },
     ],
   },
