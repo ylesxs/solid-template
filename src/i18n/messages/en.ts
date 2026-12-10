@@ -1,0 +1,17 @@
+export default {
+  "app.title": "SolidJS Template",
+  "nav.label": "Main navigation",
+  "nav.home": "Home",
+  "nav.about": "About",
+  "language.label": "Language",
+  "language.loadFailed": "Could not load the language. Please try again.",
+  "route.loading": "Loading page…",
+  "about.description": "A client-side application template built with SolidJS, Rspack, and TypeScript.",
+  "notFound.title": "Page not found",
+  "notFound.returnHome": "Return home",
+  "counter.title": "Counter",
+  "counter.value": "Current count",
+  "counter.decrement": "Decrease",
+  "counter.reset": "Reset",
+  "counter.increment": "Increase",
+};

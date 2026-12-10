@@ -1,0 +1,100 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #15273b;
+  background: #f2f6fc;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+}
+
+:is(a, button):focus-visible {
+  outline: 2px solid #1d54ae;
+  outline-offset: 4px;
+}
+
+.app {
+  box-sizing: border-box;
+  max-width: 40rem;
+  margin-inline: auto;
+  padding: clamp(3rem, 12vh, 7rem) clamp(1rem, 5vw, 2.5rem) 3rem;
+}
+
+.app-header {
+  margin-bottom: 2rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 7vw, 3.25rem);
+  line-height: 1.15;
+}
+
+.app-header p {
+  margin: 0.75rem 0 0;
+  color: #445a72;
+}
+
+.app-toolbar,
+.app-nav,
+.language-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.app-toolbar {
+  align-items: start;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.app-nav a,
+.language-switcher button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: 0.75rem;
+  border: 1px solid transparent;
+  border-radius: 0.625rem;
+  color: #1d3857;
+  background: transparent;
+}
+
+.language-switcher button {
+  border-color: #bdcde2;
+  cursor: pointer;
+}
+
+.app-nav a[aria-current="page"],
+.language-switcher button[aria-pressed="true"] {
+  border-color: #1d54ae;
+  color: #fff;
+  background: #1d54ae;
+}
+
+.language-switcher button:disabled {
+  cursor: wait;
+}
+
+.app-header .language-error {
+  color: #942323;
+}
+
+.page-panel {
+  padding: clamp(1.25rem, 5vw, 2rem);
+  border: 1px solid #d3dfef;
+  border-radius: 1.25rem;
+  background: #fff;
+}
+
+.page-panel h2 {
+  margin-top: 0;
+}

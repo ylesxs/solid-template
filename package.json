@@ -1,0 +1,31 @@
+{
+  "name": "solid-rspack-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "rspack dev",
+    "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.rspack.json",
+    "build": "npm run typecheck && rspack build",
+    "preview": "rspack preview --port 4173"
+  },
+  "dependencies": {
+    "@solidjs/router": "2.0.1",
+    "@solidjs/web": "2.0.5",
+    "solid-js": "2.0.5"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.17",
+    "@babel/preset-typescript": "^7.29.17",
+    "@rspack/cli": "2.3.7",
+    "@rspack/core": "2.3.7",
+    "@rspack/dev-server": "^2.2.3",
+    "@solidjs/babel-plugin": "^2.0.4",
+    "@types/node": "^22.12.0",
+    "babel-loader": "^10.1.1",
+    "typescript": "7.0.2"
+  }
+}

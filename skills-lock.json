@@ -1,0 +1,68 @@
+{
+  "skills": {
+    "playwright-cli": {
+      "commit": "783ef86e2b59985e5af2d0056c64801266c8e0a9",
+      "computedHash": "2d650bd01f7cb9d936bc66904e20c0198f493087907ff449300b75f0d043e236",
+      "skillPath": "skills/playwright-cli/SKILL.md",
+      "source": "microsoft/playwright-cli",
+      "sourceType": "github"
+    },
+    "rsdoctor-analysis": {
+      "commit": "0d363c333959d2aefd6a9bdbd04f73353c7a753c",
+      "computedHash": "9b1b9f6415bc5c4e983390f9579ee890b55af533ca1d9bafc059bc3268c52de9",
+      "skillPath": "skills/rsdoctor-analysis/SKILL.md",
+      "source": "rstackjs/agent-skills",
+      "sourceType": "github"
+    },
+    "rspack-best-practices": {
+      "commit": "0d363c333959d2aefd6a9bdbd04f73353c7a753c",
+      "computedHash": "8f25af95688124fef40d61d07d5173b0fbcc8df1e8af16106a156e681ec5bcf9",
+      "skillPath": "skills/rspack-best-practices/SKILL.md",
+      "source": "rstackjs/agent-skills",
+      "sourceType": "github"
+    },
+    "rspack-split-chunks": {
+      "commit": "0d363c333959d2aefd6a9bdbd04f73353c7a753c",
+      "computedHash": "b38b83b391e329a28fe4459dcf50982bb5acb7c4c24be36d8b3032c986ab53f9",
+      "skillPath": "skills/rspack-split-chunks/SKILL.md",
+      "source": "rstackjs/agent-skills",
+      "sourceType": "github"
+    },
+    "rspack-tracing": {
+      "commit": "0d363c333959d2aefd6a9bdbd04f73353c7a753c",
+      "computedHash": "3458eed78e6b0094c2169279f207a78861f6fd311f80adb9bc8bb1cc5df6ecd9",
+      "skillPath": "skills/rspack-tracing/SKILL.md",
+      "source": "rstackjs/agent-skills",
+      "sourceType": "github"
+    },
+    "solidjs-v2": {
+      "commit": "b9f6d3e8644ee240665ce3180027d46afaa29dbd",
+      "computedHash": "7c59b25945200e99d6caa94fb6e8df943f9a0a166c7f6d4277c39dba81877249",
+      "skillPath": "skills/solidjs-v2/SKILL.md",
+      "source": "khmm12/solidjs-v2-skills",
+      "sourceType": "github"
+    },
+    "solidjs-v2-migration": {
+      "commit": "b9f6d3e8644ee240665ce3180027d46afaa29dbd",
+      "computedHash": "07e464b6407ac8cdbdba8ad44acf2b43a1bd71c5e1da0c6732648e6d662de83f",
+      "skillPath": "skills/solidjs-v2-migration/SKILL.md",
+      "source": "khmm12/solidjs-v2-skills",
+      "sourceType": "github"
+    },
+    "solidjs-v2-reviewer": {
+      "commit": "b9f6d3e8644ee240665ce3180027d46afaa29dbd",
+      "computedHash": "70be0ad370769c741b5069fcd5d49976d3b57bcbe5d6cc82d4ca4fda2573ec38",
+      "skillPath": "skills/solidjs-v2-reviewer/SKILL.md",
+      "source": "khmm12/solidjs-v2-skills",
+      "sourceType": "github"
+    },
+    "webapp-testing": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "computedHash": "48cd9a742a59250edec6db89cf081ef5465f365e2133f6d6c5e29c380b754b7d",
+      "skillPath": "skills/webapp-testing/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
