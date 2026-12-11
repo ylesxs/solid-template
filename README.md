@@ -11,6 +11,8 @@ npm ci
 npm run dev
 ```
 
+使用 pnpm 时，执行 `pnpm install --frozen-lockfile`，再执行 `pnpm dev` 或 `pnpm build`。切换包管理器前，先停止使用当前依赖的进程，并将旧的 `node_modules` 移出原位置。
+
 开发服务器运行在 `http://127.0.0.1:3000`，修改源码后会刷新页面。
 
 | 命令 | 用途 |
@@ -18,6 +20,8 @@ npm run dev
 | `npm run typecheck` | 检查应用源码与 Rspack 配置的类型 |
 | `npm run build` | 先检查类型，再生成 `dist/` |
 | `npm run preview` | 本地预览已构建的 `dist/`，端口 4173 |
+
+构建产物的入口为 `dist/index.html`。入口和按需加载的 JS、CSS 分别输出到 `dist/assets/js/` 和 `dist/assets/css/`。需要输出为独立文件的 Rspack 资源模块统一放在 `dist/assets/media/`。
 
 ## 目录结构
 

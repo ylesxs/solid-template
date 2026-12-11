@@ -24,6 +24,11 @@ export default defineConfig({
   output: {
     path: resolve(import.meta.dirname, "dist"),
     publicPath: "/",
+    filename: "assets/js/[name].js",
+    chunkFilename: "assets/js/[id].js",
+    cssFilename: "assets/css/[name].css",
+    cssChunkFilename: "assets/css/[id].css",
+    assetModuleFilename: "assets/media/[hash][ext][query]",
     clean: true,
   },
   resolve: {
